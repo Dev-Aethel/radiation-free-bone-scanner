@@ -1,0 +1,22 @@
+# Simulation plan
+
+**Status:** not started. No simulation results exist yet.
+
+## Goal
+Test the imaging logic in software, at no cost, before any hardware is bought.
+
+## Planned experiments
+- **S1, basic scan:** a 2D virtual limb with one bone-like target. A virtual antenna steps around it, each position records a simulated echo, and delay-and-sum imaging builds the image. Metric: position error of the target.
+- **S2, skin reflection:** add a skin layer that produces a strong echo. Test ways to remove it. Metric: target visibility before and after.
+- **S3, multi-frequency blending:** compare single-frequency images with a blended image. Metric: target position error and image sharpness.
+- **S4, bandwidth versus resolution:** vary the sweep range (for example 1-4 GHz versus 1-6 GHz). Metric: smallest separable gap between two targets.
+- **S5, ultrasound:** a virtual 2D sweep over a bone-like surface, building a 3D point cloud from frames and positions. Metric: surface error.
+
+## Tools
+Python with NumPy and Matplotlib, using code written by the author. Optional later: openEMS or gprMax for more realistic electromagnetic simulation (not yet checked for suitability).
+
+## Rules
+- Label every figure "simulation".
+- Fix random seeds and save all parameters with each figure.
+- Keep scripts and outputs in this folder.
+- Report failed experiments too.
