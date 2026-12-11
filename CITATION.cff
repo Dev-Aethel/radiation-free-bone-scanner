@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Radiation-Free Bone Scanner: a design study"
+authors:
+  - family-names: "Enoch"
+    given-names: "Kolajo"
+date-released: 2026-12-11
+license: MIT
+keywords:
+  - bone imaging
+  - ultrasound
+  - microwave imaging
+  - radiation-free
+  - design study
